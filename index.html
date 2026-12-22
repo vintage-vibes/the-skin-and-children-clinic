@@ -1,0 +1,802 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1, viewport-fit=cover"
+    >
+
+    <title>The Skin &amp; Children Clinic | Dr. Ayanda Nomvula Ntshangase</title>
+
+    <meta
+        name="description"
+        content="Dermatology for adults and children with Dr Ayanda. Explore skin care services, learn about the clinic and request an appointment."
+    >
+    <link rel="shortcut icon" href="images/favicon.png" type="image/x-icon">
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,300,100&family=Fragment+Mono&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- ======================================
+         HEADER & NAVIGATION
+    ======================================= -->
+
+    <header>
+
+        <div id="frag" aria-hidden="true"></div>
+
+        <a class="logo" href="#top">
+            <img src="images/logo.png" alt="">
+            <!-- The Skin &amp;<br>
+            Children Clinic -->
+        </a>
+
+        <nav>
+            <a href="#services" style="--d: 0">Services</a>
+            <a href="#about" style="--d: 1">About</a>
+            <a href="#why" style="--d: 2">How it works</a>
+            <a href="#tree" style="--d: 3">Find care</a>
+            <a href="#location" style="--d: 4">Location</a>
+        </nav>
+
+        <button class="book btn">
+            Book a visit
+        </button>
+
+        <button
+            id="burger"
+            aria-label="Menu"
+            aria-expanded="false"
+        >
+            <span></span>
+            <span></span>
+        </button>
+
+    </header>
+
+
+    <!-- ======================================
+         HERO SECTION
+    ======================================= -->
+
+    <div class="pad" id="top">
+
+        <section class="hero">
+
+            <!-- Background image -->
+            <div
+                class="ph back"
+                data-k="background"
+            >
+                <img
+                    src="images/forehead.jpeg"
+                    alt=""
+                    onerror="this.remove()"
+                >
+            </div>
+
+            <!-- Main hero image -->
+            <div
+                class="ph center"
+                data-k="hero"
+            >
+                <img
+                    src="images/skin.jpeg"
+                    alt="Dr Ayanda"
+                    onerror="this.remove()"
+                >
+            </div>
+
+            <h1>
+                Skin care for<br>
+                every age
+            </h1>
+
+            <p>
+                Dermatology for adults and children<br>
+                with Dr. Ayanda Nomvula Ntshangase
+            </p>
+
+        </section>
+
+    </div>
+
+
+    <!-- ======================================
+         INTRODUCTION / SCROLLING TEXT
+    ======================================= -->
+
+    <section
+        class="track"
+        id="say"
+        style="height: 320vh"
+    >
+
+        <div class="stick say">
+
+            <div>
+
+                <h2>Your skin tells a story.</h2>
+
+                <h2>
+                    Little skin needs extra gentle care.
+                </h2>
+
+                <h2>
+                    We listen first, then treat.
+                </h2>
+
+            </div>
+
+            <button class="book">
+                Book a consultation
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ======================================
+         SERVICE IMAGES
+         Keep these in the same order as the
+         services defined in script.js.
+    ======================================= -->
+
+    <div id="svcimgs" hidden>
+
+        <img
+            data-s="0"
+            src="images/children-skin.jpeg"
+            alt=""
+            onerror="this.remove()"
+        >
+
+        <img
+            data-s="1"
+            src="images/acne.jpeg"
+            alt=""
+            onerror="this.remove()"
+        >
+
+        <img
+            data-s="2"f
+            src="images/pegmentaion-2.jpeg"
+            alt=""
+            onerror="this.remove()"
+        >
+
+        <img
+            data-s="3"
+            src="images/anti-aging.jpeg"
+            alt=""
+            onerror="this.remove()"
+        >
+        <img
+            data-s="4"
+            src="images/mole.jpeg"
+            alt=""
+            onerror="this.remove()"
+        >
+        <img
+            data-s="5"
+            src="images/cellulite-3.jpeg"
+            alt=""
+            onerror="this.remove()"
+        >
+
+    </div>
+
+
+    <!-- ======================================
+         SERVICES SECTION
+    ======================================= -->
+
+    <section
+        class="track"
+        id="services"
+        style="height: 450vh"
+    >
+
+        <div
+            class="stick svc"
+            id="svc"
+        >
+
+            <div
+                class="dots"
+                id="dots"
+            ></div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ======================================
+         ABOUT SECTION
+    ======================================= -->
+
+    <div id="about">
+
+        <!-- Meet the doctor -->
+        <section class="panel">
+
+            <div class="fade">
+
+                <h2>Meet Dr. Ayanda Nomvula Ntshangase</h2>
+
+                <p>
+                    A dermatologist with a focus on skin care
+                    for the whole family, from newborns to
+                    grandparents.
+                </p>
+
+                <p>
+                    Adults get honest advice on what will help,
+                    what it involves and what to expect.
+                </p>
+
+            </div>
+
+            <!-- Doctor photograph -->
+            <div
+                class="ph fade"
+                data-k="doctor"
+            >
+
+                <img
+                    src="images/doctor.jpg"
+                    alt="Dr Ayanda at the clinic"
+                    onerror="this.remove()"
+                >
+
+                <div class="stat glass">
+
+                    <b>10+ yrs</b>
+
+                   General Practitioner (GP) 
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Care for children -->
+        <section class="panel flip">
+
+            <div class="fade">
+
+                <h2>Care for children</h2>
+
+                <p>
+                    Children get time to settle in.
+                    Parents get clear answers and a plan
+                    they can follow at home.
+                </p>
+
+            </div>
+
+            <!-- Children photograph -->
+            <div
+                class="ph fade"
+                data-k="children"
+            >
+
+                <img
+                    src="images/children-about.jpeg"
+                    alt="A child’s clinic visit"
+                    onerror="this.remove()"
+                >
+
+                <div class="stat glass">
+
+                    <b>0–13</b>
+
+                    ages seen 5
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </div>
+
+
+    <!-- ======================================
+         WHY CHOOSE US
+    ======================================= -->
+
+    <section
+        class="track why"
+        id="why"
+        style="height: 350vh"
+    >
+
+        <div class="stick">
+
+            <h2>Why choose us</h2>
+
+            <div id="row">
+
+                <!-- Animated connecting line -->
+                <svg
+                    id="line"
+                    aria-hidden="true"
+                >
+                    <path></path>
+                </svg>
+
+
+                <!-- Step 1 -->
+                <article class="step step-1">
+
+                    <b>1</b>
+
+                    <h3>Book</h3>
+
+                    <p>
+                        Pick a service and a time that
+                        suits your family.
+                    </p>
+
+                </article>
+
+
+                <!-- Step 2 -->
+                <article class="step step-2">
+
+                    <b>2</b>
+
+                    <h3>Listen</h3>
+
+                    <p>
+                        We hear your history and what
+                        worries you most.
+                    </p>
+
+                </article>
+
+
+                <!-- Step 3 -->
+                <article class="step step-3">
+
+                    <b>3</b>
+
+                    <h3>Examine</h3>
+
+                    <p>
+                        A gentle, careful look,
+                        explained as we go.
+                    </p>
+
+                </article>
+
+
+                <!-- Step 4 -->
+                <article class="step step-4">
+
+                    <b>4</b>
+
+                    <h3>Plan</h3>
+
+                    <p>
+                        You leave with simple written steps.
+                    </p>
+
+                </article>
+
+
+                <!-- Step 5 -->
+                <article class="step step-5">
+
+                    <b>5</b>
+
+                    <h3>Follow up</h3>
+
+                    <p>
+                        We check progress and adjust the plan.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ======================================
+         FIND YOUR CARE
+    ======================================= -->
+
+    <section
+        class="tree"
+        id="tree"
+    >
+
+        <h2>Find your care</h2>
+
+        <p style="margin: 14px 0 24px">
+            Start with who the visit is for.
+        </p>
+
+        <span class="root">
+            Who needs care?
+        </span>
+
+        <div class="br">
+
+            <!-- Adult services -->
+            <div>
+
+                <h3>Adults</h3>
+
+                <ul>
+                    <li>Acne</li>
+                    <li>Pigmentation</li>
+                    <li>Mole checks</li>
+                </ul>
+
+            </div>
+
+
+            <!-- Children's services -->
+            <div>
+
+                <h3>Children</h3>
+
+                <ul>
+                    <li>Eczema</li>
+                    <li>Rashes</li>
+                    <li>Birthmarks</li>
+                </ul>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ======================================
+         LOCATION
+    ======================================= -->
+
+    <section class="location" id="location">
+
+        <div class="location-head">
+            <div>
+                <span class="eyebrow">VISIT OUR CLINIC</span>
+                <h2>A welcoming space<br>for <em>better care.</em></h2>
+            </div>
+
+            <p>
+                From your first visit to your follow-up,
+                we're here to make your experience comfortable.
+            </p>
+        </div>
+
+
+        <div class="location-grid">
+
+            <!-- CLINIC PHOTO GALLERY -->
+            <div class="location-gallery">
+
+                <div class="gallery-main">
+
+                    <img
+                        id="mainClinicImage"
+                        src="images/location-outside.jpg"
+                        alt="Clinic exterior"
+                    >
+
+                    <!-- Floating Google rating -->
+                    <div class="google-rating">
+
+                        <div class="google-icon">G</div>
+
+                        <div>
+                            <strong>Google Reviews</strong>
+
+                            <div class="rating-stars">
+                                ★★★★★
+                                <span>4.7</span>
+                            </div>
+
+                            <small> 25 reviews</small>
+                        </div>
+
+                    </div>
+
+                    <span class="image-caption" id="imageCaption">
+                        Our clinic exterior
+                    </span>
+
+                </div>
+
+
+                <!-- CLICKABLE THUMBNAILS -->
+                <div class="gallery-thumbs">
+
+                    <button
+                        class="gallery-thumb active"
+                        data-image="images/exterior.png"
+                        data-caption="Our clinic exterior"
+                    >
+                        <img src="images/exterior.png" alt="Clinic exterior">
+                        <span>Exterior</span>
+                    </button>
+
+                    <button
+                        class="gallery-thumb"
+                        data-image="images/reception.jpeg"
+                        data-caption="Our reception area"
+                    >
+                        <img src="images/reception.jpeg" alt="Clinic reception">
+                        <span>Reception</span>
+                    </button>
+
+                    <button
+                        class="gallery-thumb"
+                        data-image="images/interior.jpeg"
+                        data-caption="Inside our clinic"
+                    >
+                        <img src="images/interior.jpeg" alt="Clinic interior">
+                        <span>Interior</span>
+                    </button>
+
+                    <button
+                        class="gallery-thumb"
+                        data-image="images/consultion.jpeg"
+                        data-caption="Our consultation room"
+                    >
+                        <img src="images/consultion.jpeg" alt="Consultation room">
+                        <span>Consultation</span>
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- GOOGLE MAP -->
+            <div class="location-map">
+
+                <div class="map-frame">
+
+                    <iframe
+                        src="https://www.google.com/maps?q=The%20Skin%20%26%20Children%20Clinic%2C%20Ladysmith%2C%20KwaZulu-Natal&output=embed"
+                        loading="lazy"
+                        allowfullscreen
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Find The Skin and Children Clinic on Google Maps"
+                    ></iframe>
+
+                </div>
+
+
+                <div class="map-details">
+
+                    <div>
+                        <span class="eyebrow">FIND OUR CLINIC</span>
+                        <h3>Come and see us.</h3>
+
+                        <p>
+                           45B CONVENT ROAD<br>
+                            Umnambithi 3370
+                        </p>
+                    </div>
+
+                    <a
+                        href="https://www.google.com/maps/search/?api=1&query=The+Skin+%26+Children+Clinic+Ladysmith+KwaZulu-Natal"
+                        target="_blank"
+                        rel="noopener"
+                        class="map-link"
+                    >
+                        Get directions ↗
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ======================================
+         FOOTER
+    ======================================= -->
+
+  
+    <div class="pad">
+        <footer>
+
+            <!-- FOOTER LOGO -->
+            <div class="footer-logo">
+                <a href="#top">
+                    <img
+                        src="images/logo.png"
+                        alt="The Skin & Children Clinic"
+                    >
+                </a>
+            </div>
+
+
+            <div class="ftop">
+                <h2>Ready when you are</h2>
+                <button class="book">Book a visit</button>
+            </div>
+
+
+            <div class="fcols">
+
+                <div>
+                    <h3>The Skin &amp; Children Clinic</h3>
+                    <p>Dermatology for adults and children with Dr. Ayanda Nomvula Ntshangase</p>
+                </div>
+
+                <div>
+                    <h4>Explore</h4>
+                    <a href="#services">Services</a>
+                    <a href="#about">About</a>
+                    <a href="#why">How it works</a>
+                    <a href="#tree">Find care</a>
+                    <a href="#location">Location</a>
+                </div>
+
+                <div>
+                    <h4>Contact</h4>
+                    <p>
+                        +27 36 631 2199<br>
+                        docntshangase@yahoo.com<br>
+                        45B CONVENT ROAD<br>
+                        Umnambithi 3370
+                    </p>
+                </div>
+
+                <div>
+                    <h4>Opening hours</h4>
+                    <p>
+                        Monday to Friday: 8:00 - 17:00<br>
+                        Saturday:8:00 - 14:00 <br>
+                        Sunday: Closed
+                    </p>
+                </div>
+
+            </div>
+
+
+            <p class="mark" aria-hidden="true">
+                Skin &amp; Children
+            </p>
+
+
+            <div class="fend">
+                <small>© 2026 The Skin &amp; Children Clinic</small>
+                <button class="link" id="ck">Cookie settings</button>
+                <a href="#top">Back to top</a>
+            </div>
+
+        </footer>
+    </div>
+
+
+    <!-- ======================================
+         FLOATING ACTION BAR
+    ======================================= -->
+
+    <div class="dock">
+
+        <button class="book">
+            Book a visit
+        </button>
+
+        <button class="book">
+            Ask a question
+        </button>
+
+    </div>
+
+
+    <!-- ======================================
+         COOKIE NOTICE
+    ======================================= -->
+
+    <div
+        class="cookie"
+        id="bar"
+    >
+
+        Cookies
+
+        <button id="manage">
+            Manage
+        </button>
+
+        <button id="ok">
+            Okay
+        </button>
+
+    </div>
+
+
+    <!-- ======================================
+         BOOKING DIALOG
+    ======================================= -->
+
+    <dialog id="bk">
+
+        <button class="x">
+            Close
+        </button>
+
+        <div id="bkb"></div>
+
+    </dialog>
+
+
+    <!-- ======================================
+         COOKIE SETTINGS DIALOG
+    ======================================= -->
+
+    <dialog id="cd">
+
+        <button class="x">
+            Close
+        </button>
+
+        <h3>Cookies</h3>
+
+        <p style="margin: 16px 0">
+            Essential storage remembers this choice.
+            Analytics is optional.
+        </p>
+
+        <label>
+
+            <input
+                type="checkbox"
+                id="an"
+            >
+
+            Allow analytics
+
+        </label>
+
+        <button id="save">
+            Save choice
+        </button>
+
+    </dialog>
+
+
+    <!-- ======================================
+         JAVASCRIPT
+    ======================================= -->
+
+    <script src="script.js" defer></script>
+
+</body>
+</html>
